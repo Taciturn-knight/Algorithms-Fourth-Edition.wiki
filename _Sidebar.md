@@ -4,7 +4,12 @@
 ### 1.1 基础编程模型
 1. [Java程序的基本结构](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Basic-structure-of-a-Java-program)
 1. [原始数据类型与表达式](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Primitive-data-types-and-expressions)
-1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
-1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
-1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
-1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
+1. [语句](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Statements)
+1. [简便记法](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Shortcut-notations)
+1. [数组](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Arrays)
+1. [静态方法](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Static-methods)
+1. [API](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/API)
+1. [字符串](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Strings)
+1. [输入输出](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Input-and-output)
+1. 二分查找
+1. [练习](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Practice)
