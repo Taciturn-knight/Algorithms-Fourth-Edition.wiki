@@ -1,0 +1,10 @@
+# [Home](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki)
+# [前言](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Preface)
+## 第一章 [基础](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Fundamentals)
+### 1.1 基础编程模型
+1. [Java程序的基本结构](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Basic-structure-of-a-Java-program)
+1. [原始数据类型与表达式](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/Primitive-data-types-and-expressions)
+1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
+1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
+1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
+1. [](https://github.com/Taciturn-knight/Algorithms-Fourth-Edition/wiki/)
